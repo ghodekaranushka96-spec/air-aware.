@@ -1,0 +1,6 @@
+{
+  "name": "AirAware",
+  "description": "Monitor, understand, and predict air quality with live AQI tracking, pollutant analytics, forecasts, interactive maps, multi-city comparison, and multilingual health guidance.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
